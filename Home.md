@@ -1,8 +1,12 @@
-# Wiki del Proyecto: Elegoo Smart Robot V4 – Seguimiento de Mano
+# Wiki del Proyecto de Mecatrónica del Grupo 1
 
 ## 1. Introducción
 
-Bienvenidos a la Wiki del proyecto "Smart Robot de Elegoo V4 – Seguimiento de Mano". Este repositorio documenta el desarrollo de un sistema de seguimiento de mano para el robot de Elegoo V4, diseñado para reconocer y seguir los movimientos de una mano en tiempo real. Nuestro equipo está conformado por:
+Bienvenidos a la Wiki del proyecto "Follow Gesture". Somos el Grupo 1 de la asignatura de Mecatrónica de la carrera Ingeniería Robótica Software en la Universidad Rey Juan Carlos.
+
+![logo_urjc](https://github.com/user-attachments/assets/0b4131dc-acc5-453f-879a-5d11abdf475d)
+
+Este repositorio documenta el desarrollo de un sistema de seguimiento de mano para el robot de Elegoo V4, diseñado para reconocer y seguir los movimientos de una mano en tiempo real. Nuestro equipo está conformado por:
 - **[Rubén Bautista Barajas](https://github.com/Ruben249)**
 - **[Víctor Jiménez Trueba](https://github.com/vjimenez2021)**
 - **[Mario Delicado Díaz](https://github.com/mdelicado2021)**
@@ -42,3 +46,41 @@ Sigue estos pasos para instalar y configurar el entorno necesario para el proyec
 2. Abre la terminal y ejecuta el siguiente comando para instalar OpenCV:
    ```bash
    pip install opencv-python
+
+### 4.3 Instalación de Librerías Adicionales
+Asegúrate de instalar todas las dependencias necesarias para controlar el Elegoo Smart Robot. Algunas librerías adicionales pueden incluir:
+   ```bash
+   pip install numpy
+   ```
+## 5. Desarrollo del Proyecto
+
+### 5.1 Montaje del Follow Gesture
+Lo primero fue ir al laboratorio a por el coche, el cual nos venía desmontado, por lo cual el primer paso de todo era montarlo:
+
+![Montar](https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b)
+
+Una vez logramos montar el Smart robot, fue necesario usar las piezas de lego para darle un toque especial y poder colocar nuestro ordenador en el elegoo.
+
+
+### 5.2 Diseño del Algoritmo de Seguimiento de Mano
+Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la forma de la mano en el video capturado y calcular su posición en relación con el robot. El algoritmo básico es el siguiente:
+
+1. Captura continua de video.
+2. Detección de la mano mediante procesamiento de imagen.
+3. Cálculo de la posición relativa de la mano respecto a la posición del robot.
+4. Movimiento del robot en respuesta a la posición detectada de la mano.
+
+### 5.3 Programación de la Comunicación entre Python y Arduino
+Se estableció un sistema de comunicación serial entre Python y el microcontrolador del Elegoo. En este caso, Python envía los datos de la posición de la mano al Arduino, que interpreta los comandos y controla los motores del robot.
+
+## 6. Resultados Esperados
+
+Se espera que el robot pueda:
+- Detectar la mano del usuario en tiempo real.
+- En función de si la mano está abierta o cerrada, avanza o retrocede.
+
+## 7. Recursos Adicionales
+
+- [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
+- [Guía de Instalación de OpenCV](https://opencv.org/releases/)
+- [Documentación de Arduino IDE](https://www.arduino.cc/en/software)
