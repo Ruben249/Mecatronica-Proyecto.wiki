@@ -57,7 +57,9 @@ Asegúrate de instalar todas las dependencias necesarias para controlar el Elego
 ### 5.1 Montaje del Follow Gesture
 Lo primero fue ir al laboratorio a por el coche, el cual nos venía desmontado, por lo cual el primer paso de todo era montarlo:
 
-![Montar](https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b" width="400"/>
+</div>
 
 Una vez logramos montar el Smart robot, fue necesario usar las piezas de lego para darle un toque especial y poder colocar nuestro ordenador en el elegoo.
 
@@ -74,21 +76,30 @@ Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la 
 Se estableció un sistema de comunicación serial entre Python y el microcontrolador del Elegoo. En este caso, Python envía los datos de la posición de la mano al Arduino, que interpreta los comandos y controla los motores del robot.
 
 ### 5.4 Montaje de carrocería con LEGO
-1. Carcasa de Protección: La estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
-        Protección de Cables y Componentes: Al encerrar los componentes electrónicos, como el controlador y los cables, evitamos que se dañen por contacto accidental con objetos externos o durante la manipulación.
-        Estabilidad: La estructura de LEGO aporta rigidez al montaje, lo cual ayuda a mantener los componentes en su lugar mientras el vehículo está en movimiento.
+#### 5.4.1 Componentes del montaje:
 
-2.Parachoques Frontal: En la parte delantera del vehículo, hemos agregado un parachoques hecho con piezas de LEGO que sobresale ligeramente. Este parachoques tiene dos propósitos:
-        Absorber Impactos: Protege al vehículo en caso de colisiones frontales, evitando que los sensores y otros componentes reciban daños directos.
-        Integración con Sensores: Se ha dejado espacio para un módulo de sensor ultrasónico, montado en la parte frontal, que permite la detección de obstáculos. Esto es esencial para la navegación autónoma, ya que el sensor ayuda a que el vehículo detecte y evite obstáculos en su trayectoria.
+1. Carcasa de Protección: la estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
 
-Componentes Utilizados
+<img src="https://github.com/user-attachments/assets/f0110e33-ce9d-4211-9b1f-05d734b14d77" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/8cbbf73a-99fb-4642-a607-effa591d8b11" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/0cc913bb-7ed4-446e-a89b-d992318173ba" alt="WhatsApp Image" width="400"/>
 
-    Piezas de LEGO: Utilizadas para construir tanto la carcasa como el parachoques. Su uso facilita modificaciones rápidas y una estética visual atractiva.
-    Sensor Ultrasónico: Integrado en la estructura frontal para la detección de obstáculos.
-    Controlador Elegoo: Alojado dentro de la carcasa de LEGO para mantener la protección del sistema electrónico.
+   - Protección de Cables y Componentes: al encerrar los componentes electrónicos, como el controlador y los cables, evitamos que se dañen por contacto accidental con objetos externos o durante la manipulación.
 
-Ventajas del Diseño Modular con LEGO
+   - Estabilidad: la estructura de LEGO aporta rigidez al montaje, lo cual ayuda a mantener los componentes en su lugar mientras el vehículo está en movimiento.
+
+2. Parachoques Frontal: en la parte delantera del vehículo, hemos agregado un parachoques hecho con piezas de LEGO que sobresale ligeramente. Este parachoques tiene dos propósitos:
+
+   - Absorber Impactos: protege al vehículo en caso de colisiones frontales, evitando que los sensores y otros componentes reciban daños directos.
+
+   - Integración con Sensores: se ha dejado espacio para un módulo de sensor ultrasónico, montado en la parte frontal, que permite la detección de obstáculos. Esto es esencial para la navegación autónoma, ya que el sensor ayuda a que el vehículo detecte y evite obstáculos en su trayectoria.
+
+<img src="https://github.com/user-attachments/assets/3830689b-334b-48ed-b4d9-12408db953b2" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/920c14f4-b874-4afe-9a4c-c22cbd3d68f5" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/9c3ed772-ec0e-4523-b9a9-4f550002ea92" alt="WhatsApp Image" width="400"/>
+
+
+#### 5.4.2 Ventajas del Diseño Modular con LEGO:
 
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
 
