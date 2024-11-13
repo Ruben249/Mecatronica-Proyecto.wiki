@@ -73,6 +73,26 @@ Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la 
 ### 5.3 Programación de la Comunicación entre Python y Arduino
 Se estableció un sistema de comunicación serial entre Python y el microcontrolador del Elegoo. En este caso, Python envía los datos de la posición de la mano al Arduino, que interpreta los comandos y controla los motores del robot.
 
+### 5.4 Montaje de carrocería con LEGO
+1. Carcasa de Protección: La estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
+        Protección de Cables y Componentes: Al encerrar los componentes electrónicos, como el controlador y los cables, evitamos que se dañen por contacto accidental con objetos externos o durante la manipulación.
+        Estabilidad: La estructura de LEGO aporta rigidez al montaje, lo cual ayuda a mantener los componentes en su lugar mientras el vehículo está en movimiento.
+
+2.Parachoques Frontal: En la parte delantera del vehículo, hemos agregado un parachoques hecho con piezas de LEGO que sobresale ligeramente. Este parachoques tiene dos propósitos:
+        Absorber Impactos: Protege al vehículo en caso de colisiones frontales, evitando que los sensores y otros componentes reciban daños directos.
+        Integración con Sensores: Se ha dejado espacio para un módulo de sensor ultrasónico, montado en la parte frontal, que permite la detección de obstáculos. Esto es esencial para la navegación autónoma, ya que el sensor ayuda a que el vehículo detecte y evite obstáculos en su trayectoria.
+
+Componentes Utilizados
+
+    Piezas de LEGO: Utilizadas para construir tanto la carcasa como el parachoques. Su uso facilita modificaciones rápidas y una estética visual atractiva.
+    Sensor Ultrasónico: Integrado en la estructura frontal para la detección de obstáculos.
+    Controlador Elegoo: Alojado dentro de la carcasa de LEGO para mantener la protección del sistema electrónico.
+
+Ventajas del Diseño Modular con LEGO
+
+El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
+
+
 ## 6. Resultados Esperados
 
 Se espera que el robot pueda:
