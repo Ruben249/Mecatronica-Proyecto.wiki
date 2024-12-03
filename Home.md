@@ -95,10 +95,12 @@ Sigue estos pasos para instalar y configurar el entorno necesario para el proyec
 
 ### 4.1 Instalación de Arduino IDE
 1. Descarga e instala el [Arduino IDE](https://www.arduino.cc/en/software).
-2. Configura la placa y el puerto para el Elegoo V4:
+2. Configura la placa y el puerto para el esp32 de Elegoo V4:
    - Abre Arduino IDE.
-   - Ve a **Herramientas > Placa > Elegoo Smart Robot V4**.
-   - Configura el puerto donde esté conectado el Elegoo.
+   - Ve a **Tools > Board > AI Thinker ESP32-CAM**.
+   - Configura el puerto donde esté conectado el Elegoo en tu ordenador.
+3. Añadir el URL necesario para la esp32:
+   - Ve a **File > Preferences > Additional Board Manager URL > Pegar: https://dl.espressif.com/dl/package_esp32_index.json**.
 
 ### 4.2 Instalación de Python y OpenCV
 1. Instala Python desde [python.org](https://www.python.org/downloads/). Es necesario instalar la versión 3.8.3 ya que es la versión compatible con mediapipe.
@@ -112,11 +114,16 @@ Sigue estos pasos para instalar y configurar el entorno necesario para el proyec
 Asegúrate de instalar todas las dependencias necesarias para controlar el Elegoo Smart Robot. Algunas librerías adicionales pueden incluir:
    ```bash
    pip install numpy
-   ```
+  ```
+Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif systems:
+
+![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
+
+
 ## 5. Desarrollo del Proyecto
 
-### 5.1 Montaje del Follow Gesture
-En primerlugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
+### 5.1 Montaje del kit de Elegoo
+En primer lugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b" width="400"/>
@@ -126,24 +133,25 @@ Una vez logramos montar el Smart robot, el siguiente paso fue construir la estru
 
 
 ### 5.2 Diseño del Algoritmo de Seguimiento de Mano
+
 Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la forma de la mano en el video capturado y calcular su posición en relación con el robot. El algoritmo básico es el siguiente:
 
-1. Captura continua de video.
-2. Detección de la mano mediante procesamiento de imagen.
-3. Cálculo de la posición relativa de la mano respecto a la posición del robot.
-4. Movimiento del robot en respuesta a la posición detectada de la mano.
+1. Captura continua de video con la esp-32.
+2. Publicación de la imagen en un servidor.
+3. Suscripción con un código python a la URL del servidor.
+4. Procesamiento de la imagen con el código python con mediapipe.
+5. Comunicación por MQTT entre el código python y la esp32.
+6. Comunicación en serie entre la esp32 y el arduino.
+7. Respuesta del arduino ante la información procesada.
 
-### 5.3 Programación de la Comunicación entre Python y Arduino
-Se estableció un sistema de comunicación serial entre Python y el microcontrolador del Elegoo. En este caso, Python envía los datos de la posición de la mano al Arduino, que interpreta los comandos y controla los motores del robot.
-
-### 5.4 Montaje de carrocería con LEGO
-#### 5.4.1 Componentes del montaje:
+### 5.3 Montaje de carrocería con LEGO
+#### 5.3.1 Componentes del montaje:
 
 1. Carcasa de Protección: la estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
 
-<img src="https://github.com/user-attachments/assets/f0110e33-ce9d-4211-9b1f-05d734b14d77" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/8cbbf73a-99fb-4642-a607-effa591d8b11" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/0cc913bb-7ed4-446e-a89b-d992318173ba" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/3830689b-334b-48ed-b4d9-12408db953b2" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/920c14f4-b874-4afe-9a4c-c22cbd3d68f5" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/9c3ed772-ec0e-4523-b9a9-4f550002ea92" alt="WhatsApp Image" width="400"/>
 
    - Protección de Cables y Componentes: al encerrar los componentes electrónicos, como el controlador y los cables, evitamos que se dañen por contacto accidental con objetos externos o durante la manipulación.
 
@@ -155,9 +163,10 @@ Se estableció un sistema de comunicación serial entre Python y el microcontrol
 
    - Integración con Sensores: se ha dejado espacio para un módulo de sensor ultrasónico, montado en la parte frontal, que permite la detección de obstáculos. Esto es esencial para la navegación autónoma, ya que el sensor ayuda a que el vehículo detecte y evite obstáculos en su trayectoria.
 
-<img src="https://github.com/user-attachments/assets/3830689b-334b-48ed-b4d9-12408db953b2" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/920c14f4-b874-4afe-9a4c-c22cbd3d68f5" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/9c3ed772-ec0e-4523-b9a9-4f550002ea92" alt="WhatsApp Image" width="400"/>
+
+<img src="https://github.com/user-attachments/assets/f0110e33-ce9d-4211-9b1f-05d734b14d77" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/8cbbf73a-99fb-4642-a607-effa591d8b11" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/0cc913bb-7ed4-446e-a89b-d992318173ba" alt="WhatsApp Image" width="400"/>
 
 
 #### 5.4.2 Ventajas del Diseño Modular con LEGO:
@@ -171,7 +180,15 @@ Se espera que el robot pueda:
 - Detectar la mano del usuario en tiempo real.
 - En función de si la mano está abierta o cerrada, avanza o retrocede.
 
-## 7. Recursos Adicionales
+## 7. Problemas encontrados
+
+-El primer problema con el que nos hemos enfrentado ha sido que nuestra esp32, la esp32-Wroover, es un modelo distinto al normal, ya que está un poco modificada respecto a la original.
+Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentación de esp32 ni la que aparece en internet, sino que tuvimos que ir probando los modelos que aparecen en el código de ejemplo hasta encontrar el nuestro, ya que no aparecía en la documentación de Elegoo. El modelo es:
+```bash
+   #define CAMERA_MODEL_M5STACK_WIDE // Has PSRAM
+```
+
+## 8. Recursos Adicionales
 
 - [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
 - [Guía de Instalación de OpenCV](https://opencv.org/releases/)
