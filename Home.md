@@ -16,19 +16,78 @@ Este repositorio documenta el desarrollo de un sistema de seguimiento de mano pa
 El objetivo de este proyecto es implementar un sistema que permita al robot [Elegoo V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph) identificar una mano humana y seguir sus movimientos. Para darle un toque personal al diseño, hemos añadido 1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698) que permiten crear un soporte personalizado para el portátil, extendiendo la funcionalidad del coche original de Elegoo.
 
 ## 3. Materiales
-
 Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
-- **Kit de [Elegoo Smart Robot V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph)**
+### 3.1 Materiales necesarios:
+1. **Kit de [Elegoo Smart Robot V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph)**
+
 ![Coche-Elegoo](https://github.com/user-attachments/assets/b053d226-fa29-4d91-a783-cbdf71516a32)
 
-- **Cámara compatible** (para capturar imágenes y realizar procesamiento de imagen)
-- **Sensor de ultrasonido y otros sensores incluidos en el kit**
-- **1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698)** para la personalización y soporte
-- **Portátil**
-- **Software**:
-  - **Arduino IDE** (para programación de microcontroladores)
-  - **OpenCV** (para procesamiento de imagen y detección de mano)
-  - **Python** (para control de alto nivel y procesamiento de datos)
+2. **Cámara compatible** (para capturar imágenes y realizar procesamiento de imagen)
+3. **Sensor de ultrasonido y otros sensores incluidos en el kit**
+4. **1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698)** para la personalización y soporte
+5. **Portátil**
+6. **Software**:
+  - Arduino IDE (para programación de microcontroladores)
+  - OpenCV (para procesamiento de imagen y detección de mano)
+  - Python (para control de alto nivel y procesamiento de datos)
+
+### 3.2 Planos
+#### 3.2.1 Planos del ELEGOO
+
+- Muestra el diseño completo y ensamblado del robot con todos los componentes colocados, incluyendo las ruedas, la cámara, los módulos electrónicos y la base principal.
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/55eb83b0-87fb-4c21-8145-3b52b9c7e804"/>
+</div>
+
+
+- Indica los pasos para conectar las ruedas al chasis principal. Se observa que incluye las ruedas, neumáticos de goma y las herramientas necesarias.
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/ece663f1-252f-44e5-9800-f8ee6ee6b785"/>
+</div>
+
+
+- Resalta la selección de tornillos adecuados para fijar la placa de acrílico al chasis principal. Muestra cómo atornillarlos en la posición correcta para una base sólida.
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/131b2448-422d-4793-93ea-8d823686375b"/>
+</div>
+
+
+- Detalla la instalación del motor y cómo conectar los componentes mecánicos al cuerpo principal del robot. Se observan las conexiones de cables y las piezas estructurales.
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/21de487d-a936-4ade-816a-91c2eeb6fabd"/>
+</div>
+
+
+- Proporciona instrucciones sobre la dirección correcta para conectar los cables. Hace énfasis en las polaridades y la posición adecuada para evitar errores eléctricos.
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/c785b022-170b-40b3-9b82-252beebf6afa"/>
+</div>
+
+
+- Muestra un esquema detallado de los componentes electrónicos, como el módulo ultrasónico, la cámara, los servos y el rastreador de línea. Incluye indicaciones sobre cómo conectar la batería y los módulos a los pines correspondientes.
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/d5dc876e-251d-465d-b6c6-4bd6326a75d2"/>
+</div>
+
+
+#### 3.2.2 Planos de estructura de protección
+- Parachoques:
+<img src="https://github.com/user-attachments/assets/243b4240-0a11-4c7d-bf5f-da53085553ce" width="400"/>
+<img src="https://github.com/user-attachments/assets/c8c1a6c1-cfb0-4895-ac05-fe84ee872a20" width="445"/>
+<img src="https://github.com/user-attachments/assets/cb9e19e6-644b-46c5-9183-c282ef7b354f" width="400"/>
+
+- Capota:
+<img src="https://github.com/user-attachments/assets/87a1fe24-7756-4541-af57-0abcb3e2a79f" width="400"/>
+<img src="https://github.com/user-attachments/assets/ec16d4f2-8783-49ea-a333-a8385210ba37" width="471"/>
+<img src="https://github.com/user-attachments/assets/2b01bb14-3f2d-475d-8492-0dcbf30632ce" width="400"/>
+
+
 
 ## 4. Instalación de Software
 
@@ -42,10 +101,12 @@ Sigue estos pasos para instalar y configurar el entorno necesario para el proyec
    - Configura el puerto donde esté conectado el Elegoo.
 
 ### 4.2 Instalación de Python y OpenCV
-1. Instala Python desde [python.org](https://www.python.org/downloads/).
-2. Abre la terminal y ejecuta el siguiente comando para instalar OpenCV:
+1. Instala Python desde [python.org](https://www.python.org/downloads/). Es necesario instalar la versión 3.8.3 ya que es la versión compatible con mediapipe.
+2. Abre la terminal y ejecuta el siguiente comando para instalar OpenCV y mediapipe (es la librería que permite la detección de manos):
    ```bash
    pip install opencv-python
+   pip install mediapipe
+   ```
 
 ### 4.3 Instalación de Librerías Adicionales
 Asegúrate de instalar todas las dependencias necesarias para controlar el Elegoo Smart Robot. Algunas librerías adicionales pueden incluir:
@@ -55,13 +116,13 @@ Asegúrate de instalar todas las dependencias necesarias para controlar el Elego
 ## 5. Desarrollo del Proyecto
 
 ### 5.1 Montaje del Follow Gesture
-Lo primero fue ir al laboratorio a por el coche, el cual nos venía desmontado, por lo cual el primer paso de todo era montarlo:
+En primerlugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b" width="400"/>
 </div>
 
-Una vez logramos montar el Smart robot, fue necesario usar las piezas de lego para darle un toque especial y poder colocar nuestro ordenador en el elegoo.
+Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
 
 ### 5.2 Diseño del Algoritmo de Seguimiento de Mano
