@@ -133,9 +133,8 @@ Para que la comunicación sea viable es necesario que la ESP32 y el PC estén co
 En primer lugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b" width="400" style="transform: rotate(90deg);">
+    <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="700">
 </div>
-
 
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
