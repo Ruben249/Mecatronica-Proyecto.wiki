@@ -209,10 +209,11 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 
--
 ## 8. Recursos Adicionales
 
 - [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
+- [Documentación Diseño 3D](https://grabcad.com/library/elegoo-smart-robot-car-v3-0-1)
 - [Guía de Instalación de OpenCV](https://opencv.org/releases/)
 - [Documentación de Arduino IDE](https://www.arduino.cc/en/software)
 - [Documentación de python](https://www.python.org/downloads/release/python-383/)
+- [Documentación FreeCad](https://www.freecad.org/thankyou.php?url=https%3A%2F%2Fgithub.com%2FFreeCAD%2FFreeCAD%2Freleases%2Fdownload%2F1.0.0%2FFreeCAD_1.0.0-conda-Windows-x86_64-installer-1.exe&lang=es_ES)
