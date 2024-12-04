@@ -188,6 +188,11 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
    #define CAMERA_MODEL_M5STACK_WIDE // Has PSRAM
 ```
 
+-Otro error que nos entorpeció bastante fue que la cámara, cuando su fuente de alimentación era la batería del robot, hacía que la calidad del streaming bajase, quedándose incluso pillado. Para solucionar esto, ajustamos a mano unos valores del streaming. La mejor combinación de valores fuela siguiente:
+
+![valores_streaming](https://github.com/user-attachments/assets/de58699a-d8f7-4459-a734-7aaa59507e41)
+
+
 ## 8. Recursos Adicionales
 
 - [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
