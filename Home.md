@@ -4,7 +4,9 @@
 
 Bienvenidos a la Wiki del proyecto "Follow Gesture". Somos el Grupo 1 de la asignatura de Mecatrónica de la carrera Ingeniería Robótica Software en la Universidad Rey Juan Carlos.
 
-![logo_urjc](https://github.com/user-attachments/assets/0b4131dc-acc5-453f-879a-5d11abdf475d)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/0b4131dc-acc5-453f-879a-5d11abdf475d"/>
+</div>
 
 Este repositorio documenta el desarrollo de un sistema de seguimiento de mano para el robot de Elegoo V4, diseñado para reconocer y seguir los movimientos de una mano en tiempo real. Nuestro equipo está conformado por:
 - **[Rubén Bautista Barajas](https://github.com/Ruben249)**
@@ -37,42 +39,42 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
 - Muestra el diseño completo y ensamblado del robot con todos los componentes colocados, incluyendo las ruedas, la cámara, los módulos electrónicos y la base principal.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/55eb83b0-87fb-4c21-8145-3b52b9c7e804"/>
+    <img src="https://github.com/user-attachments/assets/ead5f067-26f3-4946-bb7e-23f74485d6f4"/>
 </div>
 
 
 - Indica los pasos para conectar las ruedas al chasis principal. Se observa que incluye las ruedas, neumáticos de goma y las herramientas necesarias.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/ece663f1-252f-44e5-9800-f8ee6ee6b785"/>
+    <img src="https://github.com/user-attachments/assets/d4247227-72d1-42b4-95db-0207ffa735bb"/>
 </div>
 
 
 - Resalta la selección de tornillos adecuados para fijar la placa de acrílico al chasis principal. Muestra cómo atornillarlos en la posición correcta para una base sólida.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/131b2448-422d-4793-93ea-8d823686375b"/>
+    <img src="https://github.com/user-attachments/assets/cf211edb-887a-451a-85f2-f1b4cebe9b5c"/>
 </div>
 
 
 - Detalla la instalación del motor y cómo conectar los componentes mecánicos al cuerpo principal del robot. Se observan las conexiones de cables y las piezas estructurales.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/21de487d-a936-4ade-816a-91c2eeb6fabd"/>
+    <img src="https://github.com/user-attachments/assets/2c87ac04-0b04-4a73-baa8-c573e6443cb5"/>
 </div>
 
 
 - Proporciona instrucciones sobre la dirección correcta para conectar los cables. Hace énfasis en las polaridades y la posición adecuada para evitar errores eléctricos.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/c785b022-170b-40b3-9b82-252beebf6afa"/>
+    <img src="https://github.com/user-attachments/assets/187feca6-01a7-4e33-b539-8098f8107cf1"/>
 </div>
 
 
 - Muestra un esquema detallado de los componentes electrónicos, como el módulo ultrasónico, la cámara, los servos y el rastreador de línea. Incluye indicaciones sobre cómo conectar la batería y los módulos a los pines correspondientes.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/d5dc876e-251d-465d-b6c6-4bd6326a75d2"/>
+    <img src="https://github.com/user-attachments/assets/c86b0ab6-89f3-4258-aedc-c0605c2917c0"/>
 </div>
 
 
@@ -119,6 +121,11 @@ Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif
 
 ![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
 
+### 4.4 Conexión red wifi
+Para que la comunicación sea viable es necesario que la ESP32 y el PC estén conectados a la misma red wifi. Para no publicar los mensajes enviados por el portátil en la red de la universidad hemos optado por utilizar nuestra wifi privada.
+
+
+
 
 ## 5. Desarrollo del Proyecto
 
@@ -126,8 +133,10 @@ Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif
 En primer lugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b" width="400"/>
+    <img src="https://github.com/user-attachments/assets/8af61d15-88ac-4145-8a85-b81ed0ec1b7b" width="400" style="transform: rotate(90deg);">
 </div>
+
+
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
