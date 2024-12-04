@@ -15,7 +15,7 @@ Este repositorio documenta el desarrollo de un sistema de seguimiento de mano pa
 
 ## 2. Objetivo
 
-El objetivo de este proyecto es implementar un sistema que permita al robot [Elegoo V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph) identificar una mano humana y seguir sus movimientos. Para darle un toque personal al diseño, hemos añadido 1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698) que permiten crear un soporte personalizado para el portátil, extendiendo la funcionalidad del coche original de Elegoo.
+El objetivo de este proyecto es implementar un sistema que permita al robot [Elegoo V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph) identificar una mano humana y seguir sus movimientos. Para darle un toque personal al diseño, hemos añadido 1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698) que permiten crear piezas protectoras para las partes más sensibles del robot además de darle un toque personal.
 
 ## 3. Materiales
 Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
@@ -117,12 +117,17 @@ Asegúrate de instalar todas las dependencias necesarias para controlar el Elego
 ```bash
 pip install numpy
 pip install pyautogui
+pip install paho-mqtt
 ```
 Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif systems:
-
+```bash
+sudo apt install mosquitto mosquitto-clients
+```
 ![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
 
-###4.4 Programación placa Arduino
+Para poder depurar la mensajería por MQTT, hemos instalado el mosquitto para poder ver lo que se sube al topic.
+
+### 4.4 Programación placa Arduino
 Para programar la placa de Arduino para poder controlar los motres del coche y sus sensores, es necesario cambiar el board:
 
 - Abre Arduino IDE.
