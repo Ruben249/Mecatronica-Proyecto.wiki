@@ -122,6 +122,14 @@ Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif
 
 ![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
 
+###4.4 Programación placa Arduino
+Para programar la placa de Arduino para poder controlar los motres del coche y sus sensores, es necesario cambiar el board:
+
+- Abre Arduino IDE.
+- Ve a **Tools > Board > Arduino Uno**.
+
+![Arduino_Uno](https://github.com/user-attachments/assets/390b3d45-9e7f-4a11-b59b-032ad7e998e7)
+
 ### 4.4 Conexión red wifi
 Para que la comunicación sea viable es necesario que la ESP32 y el PC estén conectados a la misma red wifi. Para no publicar los mensajes enviados por el portátil en la red de la universidad hemos optado por utilizar nuestra wifi privada.
 
@@ -138,10 +146,9 @@ En primer lugar, para disponer del material necesario se solicitó un kit Smart 
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
-### 5.4 Montaje de carrocería con LEGO
-#### 5.4.1 Componentes del montaje:
-
-1. Carcasa de Protección: la estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
+### 5.2 Montaje de carrocería con LEGO
+#### 5.2.1 Carcasa de Protección
+La estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
 
 <img src="https://github.com/user-attachments/assets/3830689b-334b-48ed-b4d9-12408db953b2" alt="WhatsApp Image" width="400"/>
 <img src="https://github.com/user-attachments/assets/920c14f4-b874-4afe-9a4c-c22cbd3d68f5" alt="WhatsApp Image" width="400"/>
@@ -151,7 +158,8 @@ Una vez logramos montar el Smart robot, el siguiente paso fue construir la estru
 
    - Estabilidad: la estructura de LEGO aporta rigidez al montaje, lo cual ayuda a mantener los componentes en su lugar mientras el vehículo está en movimiento.
 
-2. Parachoques Frontal: en la parte delantera del vehículo, hemos agregado un parachoques hecho con piezas de LEGO que sobresale ligeramente. Este parachoques tiene dos propósitos:
+#### 5.2.2. Parachoques Frontal
+En la parte delantera del vehículo, hemos agregado un parachoques hecho con piezas de LEGO que sobresale ligeramente. Este parachoques tiene dos propósitos:
 
    - Absorber Impactos: protege al vehículo en caso de colisiones frontales, evitando que los sensores y otros componentes reciban daños directos.
 
@@ -162,13 +170,15 @@ Una vez logramos montar el Smart robot, el siguiente paso fue construir la estru
 <img src="https://github.com/user-attachments/assets/8cbbf73a-99fb-4642-a607-effa591d8b11" alt="WhatsApp Image" width="400"/>
 <img src="https://github.com/user-attachments/assets/0cc913bb-7ed4-446e-a89b-d992318173ba" alt="WhatsApp Image" width="400"/>
 
+#### 5.2.3 Mejora estética
+Para darle a la estructura un diseño más elegante y monocromático, decidimos pintar todas las piezas de color negro mate.
 
-#### 5.4.2 Ventajas del Diseño Modular con LEGO:
+#### 5.3 Ventajas del Diseño Modular con LEGO:
 
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
 
 
-### 5.3 Diseño del Algoritmo de Seguimiento de Mano
+## 6. Resultados Esperados
 
 Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la forma de la mano en el video capturado y calcular su posición en relación con el robot. El algoritmo básico es el siguiente:
 
@@ -179,12 +189,6 @@ Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la 
 5. Comunicación por MQTT entre el código python y la esp32.
 6. Comunicación en serie entre la esp32 y el arduino.
 7. Respuesta del arduino ante la información procesada.
-
-## 6. Resultados Esperados
-
-Se espera que el robot pueda:
-- Detectar la mano del usuario en tiempo real.
-- En función de si la mano está abierta o cerrada, avanza o retrocede.
 
 ## 7. Problemas encontrados
 
@@ -200,8 +204,10 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 
+-
 ## 8. Recursos Adicionales
 
 - [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
 - [Guía de Instalación de OpenCV](https://opencv.org/releases/)
 - [Documentación de Arduino IDE](https://www.arduino.cc/en/software)
+- [Documentación de python](https://www.python.org/downloads/release/python-383/)
