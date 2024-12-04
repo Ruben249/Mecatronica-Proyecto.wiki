@@ -107,24 +107,23 @@ Sigue estos pasos para instalar y configurar el entorno necesario para el proyec
 ### 4.2 Instalación de Python y OpenCV
 1. Instala Python desde [python.org](https://www.python.org/downloads/). Es necesario instalar la versión 3.8.3 ya que es la versión compatible con mediapipe.
 2. Abre la terminal y ejecuta el siguiente comando para instalar OpenCV y mediapipe (es la librería que permite la detección de manos):
-   ```bash
-   pip install opencv-python
-   pip install mediapipe
-   ```
+```bash
+pip install opencv-python
+pip install mediapipe
+```
 
 ### 4.3 Instalación de Librerías Adicionales
 Asegúrate de instalar todas las dependencias necesarias para controlar el Elegoo Smart Robot. Algunas librerías adicionales pueden incluir:
-   ```bash
-   pip install numpy
-  ```
+```bash
+pip install numpy
+pip install pyautogui
+```
 Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif systems:
 
 ![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
 
 ### 4.4 Conexión red wifi
 Para que la comunicación sea viable es necesario que la ESP32 y el PC estén conectados a la misma red wifi. Para no publicar los mensajes enviados por el portátil en la red de la universidad hemos optado por utilizar nuestra wifi privada.
-
-
 
 
 ## 5. Desarrollo del Proyecto
@@ -139,21 +138,8 @@ En primer lugar, para disponer del material necesario se solicitó un kit Smart 
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
-
-### 5.2 Diseño del Algoritmo de Seguimiento de Mano
-
-Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la forma de la mano en el video capturado y calcular su posición en relación con el robot. El algoritmo básico es el siguiente:
-
-1. Captura continua de video con la esp-32.
-2. Publicación de la imagen en un servidor.
-3. Suscripción con un código python a la URL del servidor.
-4. Procesamiento de la imagen con el código python con mediapipe.
-5. Comunicación por MQTT entre el código python y la esp32.
-6. Comunicación en serie entre la esp32 y el arduino.
-7. Respuesta del arduino ante la información procesada.
-
-### 5.3 Montaje de carrocería con LEGO
-#### 5.3.1 Componentes del montaje:
+### 5.4 Montaje de carrocería con LEGO
+#### 5.4.1 Componentes del montaje:
 
 1. Carcasa de Protección: la estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
 
@@ -182,6 +168,18 @@ Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la 
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
 
 
+### 5.3 Diseño del Algoritmo de Seguimiento de Mano
+
+Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la forma de la mano en el video capturado y calcular su posición en relación con el robot. El algoritmo básico es el siguiente:
+
+1. Captura continua de video con la esp-32.
+2. Publicación de la imagen en un servidor.
+3. Suscripción con un código python a la URL del servidor.
+4. Procesamiento de la imagen con el código python con mediapipe.
+5. Comunicación por MQTT entre el código python y la esp32.
+6. Comunicación en serie entre la esp32 y el arduino.
+7. Respuesta del arduino ante la información procesada.
+
 ## 6. Resultados Esperados
 
 Se espera que el robot pueda:
@@ -200,6 +198,7 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 
 ![valores_streaming](https://github.com/user-attachments/assets/de58699a-d8f7-4459-a734-7aaa59507e41)
 
+-Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 
 ## 8. Recursos Adicionales
 
