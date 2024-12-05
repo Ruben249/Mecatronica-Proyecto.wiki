@@ -235,7 +235,7 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 
-## Videos
+## 8. Videos
 - [Vídeo de procesamiento rápido](https://youtu.be/qPYxiZzbFzo)
 
 ## 9. Recursos Adicionales
