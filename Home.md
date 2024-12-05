@@ -19,19 +19,45 @@ El objetivo de este proyecto es implementar un sistema que permita al robot [Ele
 
 ## 3. Materiales
 Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
+
 ### 3.1 Materiales necesarios:
-1. **Kit de [Elegoo Smart Robot V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph)**
 
-![Coche-Elegoo](https://github.com/user-attachments/assets/b053d226-fa29-4d91-a783-cbdf71516a32)
+### 3.1.1. **Kit de [Elegoo Smart Robot V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph)**
+   - **Incluye**:
+     - Motores
+     - Servo cardán
+     - Sensores:
+       - Sensor de ultrasonido
+       - Sensores infrarrojos para seguimiento de línea
+       - Sensor fotoeléctrico
+     - Controlador de motores: Chip TB6612 de doble canal
+     - Módulo WiFi: ESP32-Wover
+     - Cámara: OV2640
+     - Batería de litio: 7.4V (duración de 2 horas en modo de seguimiento de línea)
+   - **Tamaño**: 263 × 145 × 80 mm
+   - **Peso**: 1140 g
 
-2. **Cámara compatible** (para capturar imágenes y realizar procesamiento de imagen)
-3. **Sensor de ultrasonido y otros sensores incluidos en el kit**
-4. **1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698)** para la personalización y soporte
-5. **Portátil**
-6. **Software**:
-  - Arduino IDE (para programación de microcontroladores)
-  - OpenCV (para procesamiento de imagen y detección de mano)
-  - Python (para control de alto nivel y procesamiento de datos)
+### 3.1.2. **Cámara compatible**
+   - **Modelo**: OV2640
+   - Función: Captura de imágenes y procesamiento de datos para detección de manos y obstáculos.
+
+### 3.1.3. **Piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698)**
+   - 1000 piezas para personalización y soporte estructural del robot.
+
+### 3.1.4. **Portátil**
+   - Utilizado para programación, procesamiento de datos y control remoto.
+
+### 3.1.5 Software Utilizado
+
+- **Arduino IDE**
+   - Para programación de microcontroladores y control de sensores/actuadores.
+
+-  **OpenCV**
+   - Biblioteca para procesamiento de imágenes, detección de objetos y análisis visual.
+
+- **Python**
+   - Control de alto nivel.
+   - Integración con OpenCV para procesamiento de imágenes y análisis de datos.
 
 ### 3.2 Planos
 #### 3.2.1 Planos del ELEGOO
@@ -209,7 +235,10 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 
-## 8. Recursos Adicionales
+## Videos
+- [Vídeo de procesamiento rápido](https://youtu.be/qPYxiZzbFzo)
+
+## 9. Recursos Adicionales
 
 - [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
 - [Documentación Diseño 3D](https://grabcad.com/library/elegoo-smart-robot-car-v3-0-1)
