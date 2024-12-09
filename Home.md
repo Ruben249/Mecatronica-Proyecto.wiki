@@ -240,8 +240,8 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 ## 8. Mejoras futuras
 La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los siguientes aspectos:
-- Cambiar la esp32-Wrover por 
-- Añadir una rasberri pi al chasis para que no sea necesario tener que usar el portátil.
+- Cambiar la esp32-Wrover por la [ESP32-S3-WROOM](https://www.mouser.es/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1-N4R2?qs=Li%252BoUPsLEns3eX9krmrDyw%3D%3D&mgh=1&vip=1&utm_id=19105062713&gad_source=1&gclid=Cj0KCQiAx9q6BhCDARIsACwUxu5_8a5ou7l76bid9Mg_o7IE0RvswMV8w8LmJw1APA4z2PbKmPlrqlUaAj-2EALw_wcB), la cual es superior en términos de procesamiento y conectividad. Esto la hace más adecuada para nuestro proyecto, el cual necesitan una transmisión en vivo de alta calidad y una conectividad Wi-Fi más confiable. Además cuenta con soporte para Bluetooth 5.0.
+- Añadir una [Raspberry Pi](https://www.raspberrypi.com/products/compute-module-5/?variant=cm5-104032) al chasis para que no sea necesario tener que usar el portátil y que sea más compacto.
 - Diseñar e imprimir piezas en 3D para aumentar la robusted del chasis.  Aquí dejo algunos diseños:
 
 ## 9. Videos
@@ -255,3 +255,5 @@ La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los s
 - [Documentación de Arduino IDE](https://www.arduino.cc/en/software)
 - [Documentación de python](https://www.python.org/downloads/release/python-383/)
 - [Documentación FreeCad](https://www.freecad.org/thankyou.php?url=https%3A%2F%2Fgithub.com%2FFreeCAD%2FFreeCAD%2Freleases%2Fdownload%2F1.0.0%2FFreeCAD_1.0.0-conda-Windows-x86_64-installer-1.exe&lang=es_ES)
+- [Página Raspberry Pi](https://www.raspberrypi.com/products/compute-module-5/?variant=cm5-104032)
+- [Página ESP32-S3-WROOM](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf)
