@@ -150,13 +150,13 @@ pip install pyautogui
 pip install paho-mqtt
 ```
 Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif systems:
+
+![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
+
+Para poder depurar la mensajería por MQTT, hemos instalado el mosquitto para poder ver lo que se publica en el topic.
 ```bash
 sudo apt install mosquitto mosquitto-clients
 ```
-![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
-
-Para poder depurar la mensajería por MQTT, hemos instalado el mosquitto para poder ver lo que se sube al topic.
-
 ### 4.4 Programación placa Arduino
 Para programar la placa de Arduino para poder controlar los motres del coche y sus sensores, es necesario cambiar el board:
 
