@@ -238,11 +238,16 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 ![valores_streaming](https://github.com/user-attachments/assets/de58699a-d8f7-4459-a734-7aaa59507e41)
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
+## 8. Mejoras futuras
+La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los siguientes aspectos:
+- Cambiar la esp32-Wrover por 
+- Añadir una rasberri pi al chasis para que no sea necesario tener que usar el portátil.
+- Diseñar e imprimir piezas en 3D para aumentar la robusted del chasis.  Aquí dejo algunos diseños:
 
-## 8. Videos
+## 9. Videos
 - [Vídeo de procesamiento rápido](https://youtu.be/qPYxiZzbFzo)
 
-## 9. Recursos Adicionales
+## 10. Recursos Adicionales
 
 - [Documentación de Elegoo Smart Robot V4](https://elegoo.com)
 - [Documentación Diseño 3D](https://grabcad.com/library/elegoo-smart-robot-car-v3-0-1)
