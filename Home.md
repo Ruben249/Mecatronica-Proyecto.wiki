@@ -116,6 +116,7 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
 <img src="https://github.com/user-attachments/assets/2b01bb14-3f2d-475d-8492-0dcbf30632ce" width="400"/>
 
 - Cableado y Hardware:
+
 ![imagen](https://github.com/user-attachments/assets/71ebd542-ace7-4f58-990e-a43b5705bfe5)
 
 ## 4. Instalación de Software
