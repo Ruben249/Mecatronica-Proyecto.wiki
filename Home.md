@@ -165,7 +165,7 @@ Para programar la placa de Arduino para poder controlar los motres del coche y s
 
 ![Arduino_Uno](https://github.com/user-attachments/assets/390b3d45-9e7f-4a11-b59b-032ad7e998e7)
 
-### 4.4 Conexión red wifi
+### 4.5 Conexión red wifi
 Para que la comunicación sea viable es necesario que la ESP32 y el PC estén conectados a la misma red wifi. Para no publicar los mensajes enviados por el portátil en la red de la universidad hemos optado por utilizar nuestra wifi privada.
 
 
@@ -208,10 +208,21 @@ En la parte delantera del vehículo, hemos agregado un parachoques hecho con pie
 #### 5.2.3 Mejora estética
 Para darle a la estructura un diseño más elegante y monocromático, decidimos pintar todas las piezas de color negro mate.
 
-#### 5.3 Ventajas del Diseño Modular con LEGO:
-
+#### 5.2.4 Ventajas del Diseño Modular con LEGO:
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
 
+#### 5.3.1 Programación en la esp32
+Para programar la cámara y la conexión MQTT, es necesario usar la aplicación Arduino IDE anteriormente comentada.
+
+#### 5.3.2 Programación python
+Para procesar la información que nos proporciona la cámara, hay que usar una aplicación de programación al estilo de Visual Studio Code e instalarse las dependencias anteriormente indicadas.
+
+#### 5.3.3
+Por último, para programar la placa de arduino hay que usar también Arduino IDE.
+Cabe destacar que cada vez que se sube código a la placa es necesario ponerla en modo upload, mientras que cuando queremos ejecutarlo hay que poner en cam.
+A continuación adjunto una foto donde se puede apreciar la parte del arduino donde está esto que he comentado:
+
+![IMG_2835](https://github.com/user-attachments/assets/de75e4a5-4245-410f-b381-56da90a4d1dd)
 
 ## 6. Resultados Esperados
 
@@ -238,6 +249,10 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 ![valores_streaming](https://github.com/user-attachments/assets/de58699a-d8f7-4459-a734-7aaa59507e41)
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
+
+-Un error muy tedioso que tuvimos fue que en la conexión en serie hay que añadir los pines dela esp32 para que se envíen los mensajes con exíto.
+
+-El último error que tuvimos fue a la hora de transmitirse los mensajes entre la placa de arduino y la esp32. El problema consistía en que no solo se mandaban los caracteres correspondientes, sino que también se mandaba /n y /r. Para solucionarlos, cuando leíamos el mensaje, hacíamos message.tim(), siendo message la variable donde leíamos el mensaje en el arduino.
 ## 8. Mejoras futuras
 La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los siguientes aspectos:
 - Cambiar la esp32-Wrover por la [ESP32-S3-WROOM](https://www.mouser.es/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1-N4R2?qs=Li%252BoUPsLEns3eX9krmrDyw%3D%3D&mgh=1&vip=1&utm_id=19105062713&gad_source=1&gclid=Cj0KCQiAx9q6BhCDARIsACwUxu5_8a5ou7l76bid9Mg_o7IE0RvswMV8w8LmJw1APA4z2PbKmPlrqlUaAj-2EALw_wcB), la cual es superior en términos de procesamiento y conectividad. Esto la hace más adecuada para nuestro proyecto, el cual necesitan una transmisión en vivo de alta calidad y una conectividad Wi-Fi más confiable. Además cuenta con soporte para Bluetooth 5.0.
