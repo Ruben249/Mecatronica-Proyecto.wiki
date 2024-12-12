@@ -15,7 +15,8 @@ Este repositorio documenta el desarrollo de un sistema de seguimiento de mano pa
 
 ## 2. Objetivo
 
-El objetivo de este proyecto es implementar un sistema que permita al robot [Elegoo V4](https://www.elegoo.com/blogs/arduino-projects/elegoo-smart-robot-car-kit-v4-0-tutorial?srsltid=AfmBOoqh69lwhB4p94bmjPMUcalGrR8RWpb2VWuAQkhJbaQFTdQB67Ph) identificar una mano humana y seguir sus movimientos. Para darle un toque personal al diseño, hemos añadido 1000 piezas de [LEGO](https://www.lego.com/es-es/product/lego-large-creative-brick-box-10698) que permiten crear piezas protectoras para las partes más sensibles del robot además de darle un toque personal.
+El objetivo es crear un software complementario a un robot autómata para poder mover mercancías dentro de un almacén.
+La idea es que el robot sea capaz de realizar las tareas dentro del almacén, como se le haya programado, y a parte use nuestro software complementario para que el operario sea capaz de poder controlar el robot a distancia sin necesidad de usar un mando, simplemente con su mano.
 
 ## 3. Materiales
 Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
@@ -177,7 +178,7 @@ En primer lugar, para disponer del material necesario se solicitó un kit Smart 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="700">
 </div>
-
+Para realizar un correcto montaje, este es el [manual de instrucciones](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) con los pasos a seguir.
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
@@ -231,7 +232,7 @@ Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la 
 1. Captura continua de video con la esp-32.
 2. Publicación de la imagen en un servidor.
 3. Suscripción con un código python a la URL del servidor.
-4. Procesamiento de la imagen con el código python con mediapipe.
+4. Procesamiento de la imagen con el código python y con mediapipe.
 5. Comunicación por MQTT entre el código python y la esp32.
 6. Comunicación en serie entre la esp32 y el arduino.
 7. Respuesta del arduino ante la información procesada.
@@ -253,11 +254,12 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 -Un error muy tedioso que tuvimos fue que en la conexión en serie hay que añadir los pines dela esp32 para que se envíen los mensajes con exíto.
 
 -El último error que tuvimos fue a la hora de transmitirse los mensajes entre la placa de arduino y la esp32. El problema consistía en que no solo se mandaban los caracteres correspondientes, sino que también se mandaba /n y /r. Para solucionarlos, cuando leíamos el mensaje, hacíamos message.tim(), siendo message la variable donde leíamos el mensaje en el arduino.
+
 ## 8. Mejoras futuras
 La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los siguientes aspectos:
 - Cambiar la esp32-Wrover por la [ESP32-S3-WROOM](https://www.mouser.es/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1-N4R2?qs=Li%252BoUPsLEns3eX9krmrDyw%3D%3D&mgh=1&vip=1&utm_id=19105062713&gad_source=1&gclid=Cj0KCQiAx9q6BhCDARIsACwUxu5_8a5ou7l76bid9Mg_o7IE0RvswMV8w8LmJw1APA4z2PbKmPlrqlUaAj-2EALw_wcB), la cual es superior en términos de procesamiento y conectividad. Esto la hace más adecuada para nuestro proyecto, el cual necesitan una transmisión en vivo de alta calidad y una conectividad Wi-Fi más confiable. Además cuenta con soporte para Bluetooth 5.0.
 - Añadir una [Raspberry Pi](https://www.raspberrypi.com/products/compute-module-5/?variant=cm5-104032) al chasis para que no sea necesario tener que usar el portátil y que sea más compacto.
-- Diseñar e imprimir piezas en 3D para aumentar la robusted del chasis.  Aquí dejo algunos diseños:
+- Implementarle en el software que gire a la izquierda o a la derecha
 
 ## 9. Videos
 - [Vídeo de procesamiento rápido](https://youtu.be/qPYxiZzbFzo)
