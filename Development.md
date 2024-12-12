@@ -41,49 +41,8 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
    - Integración con OpenCV para procesamiento de imágenes y análisis de datos.
 
 ### 1.2 Planos
-#### 1.2.1 Planos del ELEGOO
-
-- Muestra el diseño completo y ensamblado del robot con todos los componentes colocados, incluyendo las ruedas, la cámara, los módulos electrónicos y la base principal.
-
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/ead5f067-26f3-4946-bb7e-23f74485d6f4"/>
-</div>
-
-
-- Indica los pasos para conectar las ruedas al chasis principal. Se observa que incluye las ruedas, neumáticos de goma y las herramientas necesarias.
-
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/d4247227-72d1-42b4-95db-0207ffa735bb"/>
-</div>
-
-
-- Resalta la selección de tornillos adecuados para fijar la placa de acrílico al chasis principal. Muestra cómo atornillarlos en la posición correcta para una base sólida.
-
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/cf211edb-887a-451a-85f2-f1b4cebe9b5c"/>
-</div>
-
-
-- Detalla la instalación del motor y cómo conectar los componentes mecánicos al cuerpo principal del robot. Se observan las conexiones de cables y las piezas estructurales.
-
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/2c87ac04-0b04-4a73-baa8-c573e6443cb5"/>
-</div>
-
-
-- Proporciona instrucciones sobre la dirección correcta para conectar los cables. Hace énfasis en las polaridades y la posición adecuada para evitar errores eléctricos.
-
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/187feca6-01a7-4e33-b539-8098f8107cf1"/>
-</div>
-
-
-- Muestra un esquema detallado de los componentes electrónicos, como el módulo ultrasónico, la cámara, los servos y el rastreador de línea. Incluye indicaciones sobre cómo conectar la batería y los módulos a los pines correspondientes.
-
-<div align="center">
-    <img src="https://github.com/user-attachments/assets/c86b0ab6-89f3-4258-aedc-c0605c2917c0"/>
-</div>
-
+#### 1.2.1 Planos del chasis
+Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) y otro con los [planos del modelo 3D realizado por nosotros]().
 
 #### 1.2.2 Planos de estructura de protección
 - Parachoques:
@@ -96,12 +55,13 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
 <img src="https://github.com/user-attachments/assets/ec16d4f2-8783-49ea-a333-a8385210ba37" width="471"/>
 <img src="https://github.com/user-attachments/assets/2b01bb14-3f2d-475d-8492-0dcbf30632ce" width="400"/>
 
-#### 1.2.3 Modelo fritzing
+#### 1.3 Modelo fritzing
 
 - Cableado y Hardware:
 
 ![imagen](https://github.com/user-attachments/assets/71ebd542-ace7-4f58-990e-a43b5705bfe5)
 
+Aquí podéis descargar el [modelo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/Modelos_Fritzing/Robot_Fritzing.fzz)
 ## 2. Instalación de Software
 
 Sigue estos pasos para instalar y configurar el entorno necesario para el proyecto.
