@@ -41,19 +41,18 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
    - Integración con OpenCV para procesamiento de imágenes y análisis de datos.
 
 ### 1.2 Planos
+
 #### 1.2.1 Planos del chasis
-Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) y otro con los [planos del modelo 3D realizado por nosotros]().
+Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf).
 
 #### 1.2.2 Planos de estructura de protección
 - Parachoques:
-<img src="https://github.com/user-attachments/assets/243b4240-0a11-4c7d-bf5f-da53085553ce" width="400"/>
-<img src="https://github.com/user-attachments/assets/c8c1a6c1-cfb0-4895-ac05-fe84ee872a20" width="445"/>
-<img src="https://github.com/user-attachments/assets/cb9e19e6-644b-46c5-9183-c282ef7b354f" width="400"/>
+<img src="https://github.com/user-attachments/assets/2e606768-8b0b-4275-8f5f-185e99c5fbb4" width="1000"/>
+<img src="https://github.com/user-attachments/assets/dc5faa80-d201-42ab-8e72-25684b538348" width="1000"/>
 
 - Capota:
-<img src="https://github.com/user-attachments/assets/87a1fe24-7756-4541-af57-0abcb3e2a79f" width="400"/>
-<img src="https://github.com/user-attachments/assets/ec16d4f2-8783-49ea-a333-a8385210ba37" width="471"/>
-<img src="https://github.com/user-attachments/assets/2b01bb14-3f2d-475d-8492-0dcbf30632ce" width="400"/>
+<img src="https://github.com/user-attachments/assets/4497b8be-78b5-4eca-be8d-6cf1a61ce44b" width="1000"/>
+<img src="https://github.com/user-attachments/assets/e62063a4-df59-482d-a744-b6b2587fabf5" width="1000"/>
 
 #### 1.3 Modelo fritzing
 
