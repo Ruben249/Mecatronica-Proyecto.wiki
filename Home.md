@@ -261,6 +261,8 @@ La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los s
 
 ## 9. Videos
 - [Vídeo de procesamiento rápido](https://youtu.be/qPYxiZzbFzo)
+- [Vídeo del comportamiento del robot](https://youtube.com/shorts/_fX-k46HrW0?si=R6bWQDq7aRyi7VcZ)
+- [Cómo ejecutar el código](https://youtube.com/shorts/GqVxd4gRfF0?si=GTG-VgV9AdK9l83q)
 
 ## 10. Recursos Adicionales
 
