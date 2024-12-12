@@ -98,6 +98,11 @@ Para poder depurar la mensajería por MQTT, hemos instalado el mosquitto para po
 ```bash
 sudo apt install mosquitto mosquitto-clients
 ```
+Una vez instalado, es necesario usar el siguiente comando en una terminal. Ten en cuenta que tiene que estar conectado a la misma red wifi que el portátil y la esp32:
+```bash
+mosquitto_sub -h test.mosquitto.org -p 1883 -t "gestos/mano"
+```
+
 ### 2.4 Programación placa Arduino
 Para programar la placa de Arduino para poder controlar los motres del coche y sus sensores, es necesario cambiar el board:
 
