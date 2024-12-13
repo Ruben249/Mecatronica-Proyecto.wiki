@@ -43,22 +43,37 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
 ### 1.2 Planos
 
 #### 1.2.1 Planos del chasis
-Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) y los [creados por nosotros](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/vistas_acotadas/planos_png/vistas_coche.png?raw=true) a partir de un modelo simplificado.
+Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf). Los planos creados por nosotros parten de un modelo simplificado:
+<img src="https://github.com/user-attachments/assets/0427c7a3-2639-4d56-bb8e-4be58418e8ee" width="1200"/>
+<img src="https://github.com/user-attachments/assets/97d9c03d-392b-4dfc-a666-9584f9fd8b65" width="1200"/>
+
+_Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/coche)_
+
 
 #### 1.2.2 Planos de estructura de protección
 - Parachoques:
-<img src="https://github.com/user-attachments/assets/2e606768-8b0b-4275-8f5f-185e99c5fbb4" width="1000"/>
-<img src="https://github.com/user-attachments/assets/dc5faa80-d201-42ab-8e72-25684b538348" width="1000"/>
+<img src="https://github.com/user-attachments/assets/2e606768-8b0b-4275-8f5f-185e99c5fbb4" width="1200"/>
+<img src="https://github.com/user-attachments/assets/dc5faa80-d201-42ab-8e72-25684b538348" width="1200"/>
+
+_Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/parachoques)_
 
 - Capota:
-<img src="https://github.com/user-attachments/assets/4497b8be-78b5-4eca-be8d-6cf1a61ce44b" width="1000"/>
-<img src="https://github.com/user-attachments/assets/e62063a4-df59-482d-a744-b6b2587fabf5" width="1000"/>
+<img src="https://github.com/user-attachments/assets/4497b8be-78b5-4eca-be8d-6cf1a61ce44b" width="1200"/>
+<img src="https://github.com/user-attachments/assets/e62063a4-df59-482d-a744-b6b2587fabf5" width="1200"/>
+
+_Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/capota)_
+
+- Funda cámara:
+<img src="https://github.com/user-attachments/assets/afc07fe9-8d8f-4a62-8679-7b7059708ad6" width="1200"/>
+
+_Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/camera)_
+
 
 #### 1.3 Modelo fritzing
 
 - Cableado y Hardware:
 
-![imagen](https://github.com/user-attachments/assets/4d1c6143-728c-458a-8748-a7b36b61c414)
+<img src="https://github.com/user-attachments/assets/4d1c6143-728c-458a-8748-a7b36b61c414" width="1200"/>
 
 
 Aquí podéis descargar el [modelo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/Modelos_Fritzing/Robot_Fritzing.fzz)
@@ -92,7 +107,7 @@ pip install paho-mqtt
 ```
 Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif systems:
 
-![libreria](https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67)
+<img src="https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67" width="1200">
 
 Para poder depurar la mensajería por MQTT, hemos instalado el mosquitto para poder ver lo que se publica en el topic.
 ```bash
@@ -109,7 +124,7 @@ Para programar la placa de Arduino para poder controlar los motres del coche y s
 - Abre Arduino IDE.
 - Ve a **Tools > Board > Arduino Uno**.
 
-![Arduino_Uno](https://github.com/user-attachments/assets/390b3d45-9e7f-4a11-b59b-032ad7e998e7)
+<img src="https://github.com/user-attachments/assets/390b3d45-9e7f-4a11-b59b-032ad7e998e7" width="1200">
 
 ### 2.5 Conexión red wifi
 Para que la comunicación sea viable es necesario que la ESP32 y el PC estén conectados a la misma red wifi. Para no publicar los mensajes enviados por el portátil en la red de la universidad hemos optado por utilizar nuestra wifi privada.
@@ -121,7 +136,7 @@ Para que la comunicación sea viable es necesario que la ESP32 y el PC estén co
 En primer lugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="700">
+    <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="1200">
 </div>
 Para realizar un correcto montaje, este es el [manual de instrucciones](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) con los pasos a seguir.
 
@@ -153,6 +168,9 @@ En la parte delantera del vehículo, hemos agregado un parachoques hecho con pie
 
 #### 3.2.3 Mejora estética
 Para darle a la estructura un diseño más elegante y monocromático, decidimos pintar todas las piezas de color negro mate.
+
+<img src="https://github.com/user-attachments/assets/d93048e3-003f-4792-9980-1331624a59f2" width="600"/>
+<img src="https://github.com/user-attachments/assets/fcf6ead1-8299-41f7-9e62-deb504dd2163" width="600"/>
 
 #### 3.2.4 Ventajas del Diseño Modular con LEGO:
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
