@@ -43,7 +43,7 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
 ### 1.2 Planos
 
 #### 1.2.1 Planos del chasis
-Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf).
+Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) y los [creados por nosotros](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/vistas_acotadas/planos_png/vistas_coche.png?raw=true) a partir de un modelo simplificado.
 
 #### 1.2.2 Planos de estructura de protección
 - Parachoques:
