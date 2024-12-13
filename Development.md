@@ -58,7 +58,8 @@ Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](ht
 
 - Cableado y Hardware:
 
-![imagen](https://github.com/user-attachments/assets/71ebd542-ace7-4f58-990e-a43b5705bfe5)
+![imagen](https://github.com/user-attachments/assets/4d1c6143-728c-458a-8748-a7b36b61c414)
+
 
 Aquí podéis descargar el [modelo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/Modelos_Fritzing/Robot_Fritzing.fzz)
 ## 2. Instalación de Software
