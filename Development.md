@@ -69,6 +69,14 @@ _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatr
 _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/camera)_
 
 
+#### 1.2.3 Planos de estructuras estéticas
+
+- Alerón:
+<img src="https://github.com/user-attachments/assets/ac97851a-ebbb-40b3-bf19-b5f50424e64e" width="1200"/>
+<img src="https://github.com/user-attachments/assets/8517a7ca-34e3-48c8-bc00-2af458f1332f" width="1200"/>
+
+_Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/aleron)_
+
 #### 1.3 Modelo fritzing
 
 - Cableado y Hardware:
