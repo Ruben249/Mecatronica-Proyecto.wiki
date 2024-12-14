@@ -44,27 +44,27 @@ Para llevar a cabo este proyecto, necesitaremos los siguientes materiales:
 
 #### 1.2.1 Planos del chasis
 Aquí adjunto el enlace para poder ver los [planos proporcionados por elegoo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf). Los planos creados por nosotros parten de un modelo simplificado:
-<img src="https://github.com/user-attachments/assets/0427c7a3-2639-4d56-bb8e-4be58418e8ee" width="1200"/>
-<img src="https://github.com/user-attachments/assets/97d9c03d-392b-4dfc-a666-9584f9fd8b65" width="1200"/>
+<img src="https://github.com/user-attachments/assets/0427c7a3-2639-4d56-bb8e-4be58418e8ee" width="800"/>
+<img src="https://github.com/user-attachments/assets/97d9c03d-392b-4dfc-a666-9584f9fd8b65" width="800"/>
 
 _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/coche)_
 
 
 #### 1.2.2 Planos de estructura de protección
 - Parachoques:
-<img src="https://github.com/user-attachments/assets/2e606768-8b0b-4275-8f5f-185e99c5fbb4" width="1200"/>
-<img src="https://github.com/user-attachments/assets/dc5faa80-d201-42ab-8e72-25684b538348" width="1200"/>
+<img src="https://github.com/user-attachments/assets/2e606768-8b0b-4275-8f5f-185e99c5fbb4" width="800"/>
+<img src="https://github.com/user-attachments/assets/dc5faa80-d201-42ab-8e72-25684b538348" width="800"/>
 
 _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/parachoques)_
 
 - Capota:
-<img src="https://github.com/user-attachments/assets/4497b8be-78b5-4eca-be8d-6cf1a61ce44b" width="1200"/>
-<img src="https://github.com/user-attachments/assets/e62063a4-df59-482d-a744-b6b2587fabf5" width="1200"/>
+<img src="https://github.com/user-attachments/assets/4497b8be-78b5-4eca-be8d-6cf1a61ce44b" width="800"/>
+<img src="https://github.com/user-attachments/assets/e62063a4-df59-482d-a744-b6b2587fabf5" width="800"/>
 
 _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/capota)_
 
 - Funda cámara:
-<img src="https://github.com/user-attachments/assets/afc07fe9-8d8f-4a62-8679-7b7059708ad6" width="1200"/>
+<img src="https://github.com/user-attachments/assets/afc07fe9-8d8f-4a62-8679-7b7059708ad6" width="800"/>
 
 _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/camera)_
 
@@ -72,8 +72,8 @@ _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatr
 #### 1.2.3 Planos de estructuras estéticas
 
 - Alerón:
-<img src="https://github.com/user-attachments/assets/ac97851a-ebbb-40b3-bf19-b5f50424e64e" width="1200"/>
-<img src="https://github.com/user-attachments/assets/8517a7ca-34e3-48c8-bc00-2af458f1332f" width="1200"/>
+<img src="https://github.com/user-attachments/assets/ac97851a-ebbb-40b3-bf19-b5f50424e64e" width="800"/>
+<img src="https://github.com/user-attachments/assets/8517a7ca-34e3-48c8-bc00-2af458f1332f" width="800"/>
 
 _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatronica-Proyecto/tree/main/vistas_acotadas/planos_svg/aleron)_
 
@@ -81,7 +81,7 @@ _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatr
 
 - Cableado y Hardware:
 
-<img src="https://github.com/user-attachments/assets/4d1c6143-728c-458a-8748-a7b36b61c414" width="1200"/>
+<img src="https://github.com/user-attachments/assets/4d1c6143-728c-458a-8748-a7b36b61c414" width="800"/>
 
 
 Aquí podéis descargar el [modelo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/Modelos_Fritzing/Robot_Fritzing.fzz)
@@ -115,7 +115,7 @@ pip install paho-mqtt
 ```
 Dentro del propio Arduino es necesario instalarse la libreria esp32 by Espressif systems:
 
-<img src="https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67" width="1200">
+<img src="https://github.com/user-attachments/assets/a873babe-2391-4ca1-9566-86d2a26e9e67" width="800">
 
 Para poder depurar la mensajería por MQTT, hemos instalado el mosquitto para poder ver lo que se publica en el topic.
 ```bash
@@ -132,7 +132,7 @@ Para programar la placa de Arduino para poder controlar los motres del coche y s
 - Abre Arduino IDE.
 - Ve a **Tools > Board > Arduino Uno**.
 
-<img src="https://github.com/user-attachments/assets/390b3d45-9e7f-4a11-b59b-032ad7e998e7" width="1200">
+<img src="https://github.com/user-attachments/assets/390b3d45-9e7f-4a11-b59b-032ad7e998e7" width="800">
 
 ### 2.5 Conexión red wifi
 Para que la comunicación sea viable es necesario que la ESP32 y el PC estén conectados a la misma red wifi. Para no publicar los mensajes enviados por el portátil en la red de la universidad hemos optado por utilizar nuestra wifi privada.
@@ -144,7 +144,7 @@ Para que la comunicación sea viable es necesario que la ESP32 y el PC estén co
 En primer lugar, para disponer del material necesario se solicitó un kit Smart Robot Car V4.0 en los laboratorios de la universidad. Al venir por piezas, el primer paso era montarlo:
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="1200">
+    <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="800">
 </div>
 Para realizar un correcto montaje, este es el [manual de instrucciones](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) con los pasos a seguir.
 
@@ -154,9 +154,9 @@ Una vez logramos montar el Smart robot, el siguiente paso fue construir la estru
 #### 3.2.1 Carcasa de Protección
 La estructura principal del vehículo está rodeada por una carcasa colorida hecha con bloques de LEGO. Esta carcasa cumple dos funciones:
 
-<img src="https://github.com/user-attachments/assets/3830689b-334b-48ed-b4d9-12408db953b2" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/920c14f4-b874-4afe-9a4c-c22cbd3d68f5" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/9c3ed772-ec0e-4523-b9a9-4f550002ea92" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/3830689b-334b-48ed-b4d9-12408db953b2" alt="WhatsApp Image" width="266.6"/>
+<img src="https://github.com/user-attachments/assets/920c14f4-b874-4afe-9a4c-c22cbd3d68f5" alt="WhatsApp Image" width="266.6"/>
+<img src="https://github.com/user-attachments/assets/9c3ed772-ec0e-4523-b9a9-4f550002ea92" alt="WhatsApp Image" width="266.6"/>
 
    - Protección de Cables y Componentes: al encerrar los componentes electrónicos, como el controlador y los cables, evitamos que se dañen por contacto accidental con objetos externos o durante la manipulación.
 
@@ -170,15 +170,15 @@ En la parte delantera del vehículo, hemos agregado un parachoques hecho con pie
    - Integración con Sensores: se ha dejado espacio para un módulo de sensor ultrasónico, montado en la parte frontal, que permite la detección de obstáculos. Esto es esencial para la navegación autónoma, ya que el sensor ayuda a que el vehículo detecte y evite obstáculos en su trayectoria.
 
 
-<img src="https://github.com/user-attachments/assets/f0110e33-ce9d-4211-9b1f-05d734b14d77" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/8cbbf73a-99fb-4642-a607-effa591d8b11" alt="WhatsApp Image" width="400"/>
-<img src="https://github.com/user-attachments/assets/0cc913bb-7ed4-446e-a89b-d992318173ba" alt="WhatsApp Image" width="400"/>
+<img src="https://github.com/user-attachments/assets/f0110e33-ce9d-4211-9b1f-05d734b14d77" alt="WhatsApp Image" width="266.6"/>
+<img src="https://github.com/user-attachments/assets/8cbbf73a-99fb-4642-a607-effa591d8b11" alt="WhatsApp Image" width="266.6"/>
+<img src="https://github.com/user-attachments/assets/0cc913bb-7ed4-446e-a89b-d992318173ba" alt="WhatsApp Image" width="266.6"/>
 
 #### 3.2.3 Mejora estética
 Para darle a la estructura un diseño más elegante y monocromático, decidimos pintar todas las piezas de color negro mate.
 
-<img src="https://github.com/user-attachments/assets/d93048e3-003f-4792-9980-1331624a59f2" width="425"/>
-<img src="https://github.com/user-attachments/assets/fcf6ead1-8299-41f7-9e62-deb504dd2163" width="425"/>
+<img src="https://github.com/user-attachments/assets/d93048e3-003f-4792-9980-1331624a59f2" width="400"/>
+<img src="https://github.com/user-attachments/assets/fcf6ead1-8299-41f7-9e62-deb504dd2163" width="400"/>
 
 #### 3.2.4 Ventajas del Diseño Modular con LEGO:
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
