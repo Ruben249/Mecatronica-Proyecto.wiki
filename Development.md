@@ -194,7 +194,9 @@ Por último, para programar la placa de arduino hay que usar también Arduino ID
 Cabe destacar que cada vez que se sube código a la placa es necesario ponerla en modo upload, mientras que cuando queremos ejecutarlo hay que poner en cam.
 A continuación adjunto una foto donde se puede apreciar la parte del arduino donde está esto que he comentado:
 
-![IMG_2835](https://github.com/user-attachments/assets/de75e4a5-4245-410f-b381-56da90a4d1dd)
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/de75e4a5-4245-410f-b381-56da90a4d1dd" width="800">
+</div>
 
 ## 4. Resultados Esperados
 
