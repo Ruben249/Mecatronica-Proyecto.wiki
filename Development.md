@@ -177,8 +177,8 @@ En la parte delantera del vehículo, hemos agregado un parachoques hecho con pie
 #### 3.2.3 Mejora estética
 Para darle a la estructura un diseño más elegante y monocromático, decidimos pintar todas las piezas de color negro mate.
 
-<img src="https://github.com/user-attachments/assets/d93048e3-003f-4792-9980-1331624a59f2" width="600"/>
-<img src="https://github.com/user-attachments/assets/fcf6ead1-8299-41f7-9e62-deb504dd2163" width="600"/>
+<img src="https://github.com/user-attachments/assets/d93048e3-003f-4792-9980-1331624a59f2" width="500"/>
+<img src="https://github.com/user-attachments/assets/fcf6ead1-8299-41f7-9e62-deb504dd2163" width="500"/>
 
 #### 3.2.4 Ventajas del Diseño Modular con LEGO:
 El uso de piezas de LEGO para la carcasa y el parachoques permite una gran flexibilidad y personalización. Se puede adaptar el diseño fácilmente según los cambios que se realicen en el hardware, y es sencillo desarmar y volver a montar la estructura para ajustes rápidos. Además, esta elección facilita que el proyecto sea accesible y seguro para trabajos experimentales, especialmente en entornos educativos.
