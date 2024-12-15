@@ -85,6 +85,7 @@ _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatr
 
 
 Aquí podéis descargar el [modelo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/Modelos_Fritzing/Robot_Fritzing.fzz)
+
 ## 2. Instalación de Software
 
 Sigue estos pasos para instalar y configurar el entorno necesario para el proyecto.
@@ -147,6 +148,7 @@ En primer lugar, para disponer del material necesario se solicitó un kit Smart 
     <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="800">
 </div>
 Para realizar un correcto montaje, este es el [manual de instrucciones](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) con los pasos a seguir.
+
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
