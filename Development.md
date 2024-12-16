@@ -81,7 +81,8 @@ _Los ficheros en svg en el siguiente [enlace](https://github.com/Ruben249/Mecatr
 
 - Cableado y Hardware:
 
-<img src="https://github.com/user-attachments/assets/4d1c6143-728c-458a-8748-a7b36b61c414" width="800"/>
+![imagen](https://github.com/user-attachments/assets/9b2f5b6b-3264-4f60-bb09-87cc5ad2688f)
+
 
 
 Aquí podéis descargar el [modelo](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/Modelos_Fritzing/Robot_Fritzing.fzz)
