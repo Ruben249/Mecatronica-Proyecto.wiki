@@ -24,6 +24,7 @@ El robot será capaz de realizar las tareas dentro del almacén, como se le haya
 El animal se comportará en función de los gestos realizados con la mano.
 
 - Casa domotizada
+La idea es que con una cámara te pueda analizar la mano y puedas mandarle comandos a google assistant o alexa y controlar tu hogar.
 
 ## 4. Índice
 Este es el [índice](https://github.com/Ruben249/Mecatronica-Proyecto/wiki/Index) para echarle un ojo a los aspectos más destacables del proyecto.
