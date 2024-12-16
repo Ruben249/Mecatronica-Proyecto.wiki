@@ -148,8 +148,7 @@ En primer lugar, para disponer del material necesario se solicitó un kit Smart 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/71565e82-266e-4754-b637-4956f3afc815" width="800">
 </div>
-Para realizar un correcto montaje, este es el [manual de instrucciones](https://github.com/Ruben249/Mecatronica-Proyecto/blob/main/User_Manual_kit_elegoo.pdf) con los pasos a seguir.
-
+Para realizar un correcto montaje, consulta el manual de instrucciones que está en este repositorio con los pasos a seguir.
 
 Una vez logramos montar el Smart robot, el siguiente paso fue construir la estructura LEGO para la protección del mismo.
 
