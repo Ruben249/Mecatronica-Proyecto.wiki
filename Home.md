@@ -13,8 +13,17 @@ Este repositorio documenta el desarrollo de un sistema de seguimiento de mano pa
 
 ## 2. Objetivo
 
-El objetivo es crear un software complementario a un robot autómata para poder mover mercancías dentro de un almacén.
-La idea es que el robot sea capaz de realizar las tareas dentro del almacén, como se le haya programado, y a parte use nuestro software complementario para que el operario sea capaz de poder controlar el robot a distancia sin necesidad de usar un mando, simplemente con su mano.
+El objetivo es crear un software complementario que permita procesar imágenes y detectar la posición de la mano para actuar en consecuencia.
 
-## 3. Índice
+## 3. Otras aplicaciones
+
+- Robot autómata para poder mover mercancías dentro de un almacén.
+El robot será capaz de realizar las tareas dentro del almacén, como se le haya programado, y a parte use nuestro software complementario para que el operario sea capaz de poder controlar el robot a distancia sin necesidad de usar un mando, simplemente con su mano.
+
+- Animal de juguete
+El animal se comportará en función de los gestos realizados con la mano.
+
+- Casa domotizada
+
+## 4. Índice
 Este es el [índice](https://github.com/Ruben249/Mecatronica-Proyecto/wiki/Index) para echarle un ojo a los aspectos más destacables del proyecto.
