@@ -217,7 +217,7 @@ Para permitir que el robot siga una mano, se utiliza OpenCV para identificar la 
 -El primer problema con el que nos hemos enfrentado ha sido que nuestra esp32, la esp32-Wroover, es un modelo distinto al normal, ya que está un poco modificada respecto a la original.
 Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentación de esp32 ni la que aparece en internet, sino que tuvimos que ir probando los modelos que aparecen en el código de ejemplo hasta encontrar el nuestro, ya que no aparecía en la documentación de Elegoo. El modelo es:
 ```bash
-   #define CAMERA_MODEL_M5STACK_WIDE // Has PSRAM
+   define CAMERA_MODEL_M5STACK_WIDE // Has PSRAM
 ```
 
 -Otro error que nos entorpeció bastante fue que la cámara, cuando su fuente de alimentación era la batería del robot, hacía que la calidad del streaming bajase, quedándose incluso pillado. Para solucionar esto, ajustamos a mano unos valores del streaming. La mejor combinación de valores fuela siguiente:
@@ -235,6 +235,8 @@ La versión creada es la 1.1.4. Para un futuro, sería conveniente mejorar los s
 - Cambiar la esp32-Wrover por la [ESP32-S3-WROOM](https://www.mouser.es/ProductDetail/Espressif-Systems/ESP32-S3-WROOM-1-N4R2?qs=Li%252BoUPsLEns3eX9krmrDyw%3D%3D&mgh=1&vip=1&utm_id=19105062713&gad_source=1&gclid=Cj0KCQiAx9q6BhCDARIsACwUxu5_8a5ou7l76bid9Mg_o7IE0RvswMV8w8LmJw1APA4z2PbKmPlrqlUaAj-2EALw_wcB), la cual es superior en términos de procesamiento y conectividad. Esto la hace más adecuada para nuestro proyecto, el cual necesitan una transmisión en vivo de alta calidad y una conectividad Wi-Fi más confiable. Además cuenta con soporte para Bluetooth 5.0.
 - Añadir una [Raspberry Pi](https://www.raspberrypi.com/products/compute-module-5/?variant=cm5-104032) al chasis para que no sea necesario tener que usar el portátil y que sea más compacto.
 - Implementarle en el software que gire a la izquierda o a la derecha
+- Implementar el ultrasonidos para evitar colisiones.
+- Implementar el servo para que si no encuentra una mano gire la cámara en busca de ella.
 
 ## 7. Videos
 - [Vídeo de procesamiento rápido](https://youtu.be/qPYxiZzbFzo)
