@@ -225,7 +225,7 @@ Esto nos causó que a la hora de incluir el modelo, no fuese el de la documentac
 
 -Otro error que tuvimos que solventar fue que la versión 3.8.3 de python no es compatible con selenium, lo cual nos permitía abrir el navegador con python. Entonces, decidimos que lo mejor era abrirlo a mano nosotoros y capturar la pantalla con pyautogui.
 
--Un error muy tedioso que tuvimos fue que en la conexión en serie hay que añadir los pines dela esp32 para que se envíen los mensajes con exíto.
+-Un error muy tedioso que tuvimos fue que en la conexión en serie hay que añadir los pines de la esp32 para que se envíen los mensajes con exíto, no basta con hacer un simple print.
 
 -El último error que tuvimos fue a la hora de transmitirse los mensajes entre la placa de arduino y la esp32. El problema consistía en que no solo se mandaban los caracteres correspondientes, sino que también se mandaba /n y /r. Para solucionarlos, cuando leíamos el mensaje, hacíamos message.tim(), siendo message la variable donde leíamos el mensaje en el arduino.
 
