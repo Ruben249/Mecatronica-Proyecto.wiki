@@ -179,7 +179,6 @@ En la parte delantera del vehículo, hemos agregado un parachoques hecho con pie
 #### 3.2.3 Mejora estética
 Para darle a la estructura un diseño más elegante y monocromático, decidimos pintar todas las piezas de color negro mate.
 
-<img src="https://github.com/user-attachments/assets/d93048e3-003f-4792-9980-1331624a59f2" width="400"/>
 <img src="https://github.com/user-attachments/assets/fcf6ead1-8299-41f7-9e62-deb504dd2163" width="400"/>
 
 #### 3.2.4 Ventajas del Diseño Modular con LEGO:
